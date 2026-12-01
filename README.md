@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · AI/ML Enthusiast · Final-year CS @ SITST, Kerala**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jnanamithran.vercel.app-black?style=flat-square&logo=vercel)](https://jnanamithran.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jnanamithran.vercel.app-black?style=flat-square&logo=vercel)](https://jn4n1.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/jnanamithran)
 [![X](https://img.shields.io/badge/X-Follow-black?style=flat-square&logo=x)](https://x.com/JN4NI)
 [![Discord](https://img.shields.io/badge/Discord-JN4NI-5865F2?style=flat-square&logo=discord)](https://discord.com/users/JN4NI)
